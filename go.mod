@@ -3,7 +3,7 @@ module github.com/combor/k8s-mongo-labeler-sidecar
 go 1.27.5
 
 require (
-	github.com/phuslu/log v1.0.138
+	github.com/phuslu/log v1.0.139
 	github.com/stretchr/testify v1.12.1
 	go.mongodb.org/mongo-driver/v2 v2.10.1
 	k8s.io/api v0.37.3
