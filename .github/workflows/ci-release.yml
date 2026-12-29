@@ -38,9 +38,9 @@ jobs:
         cache: ${{ !startsWith(github.ref, 'refs/tags/') }}
 
     - name: Run golangci-lint
-      uses: golangci/golangci-lint-action@v9.3.0
+      uses: golangci/golangci-lint-action@v10.0.0
       with:
-        version: v2.15.0
+        version: v2.16.0
         args: --timeout=10m
 
   test-coverage:
@@ -67,7 +67,7 @@ jobs:
       run: go test -coverprofile=coverage.out -covermode=atomic ./...
 
     - name: Upload to Codecov
-      uses: codecov/codecov-action@v7.1.1
+      uses: codecov/codecov-action@v7.2.0
       with:
         files: coverage.out
         token: ${{ secrets.CODECOV_TOKEN }}
