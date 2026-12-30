@@ -88,12 +88,12 @@ Container images are published to GHCR at:
 `ghcr.io/combor/k8s-mongo-labeler-sidecar`, for `linux/amd64` and `linux/arm64`.
 
 ```bash
-docker pull ghcr.io/combor/k8s-mongo-labeler-sidecar:0.8.5
+docker pull ghcr.io/combor/k8s-mongo-labeler-sidecar:0.8.6
 ```
 
 ## Deployment
 
-[deployment-example.yaml](deployment-example.yaml) provides a three-member replica-set example using MongoDB 9.0.8.
+[deployment-example.yaml](deployment-example.yaml) provides a three-member replica-set example using MongoDB 9.0.9.
 
 > **Demo only:** MongoDB has no authentication or TLS; `emptyDir` data is lost when pods are removed. Configure authentication, TLS, and persistent storage for production. The NetworkPolicy limits ingress to same-namespace traffic on port 27017 only when enforced by the CNI.
 
